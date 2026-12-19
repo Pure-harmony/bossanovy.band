@@ -173,14 +173,14 @@
   .lt-feature .cap{position:absolute;left:0;right:0;bottom:0;padding:60px 28px 24px;background:linear-gradient(transparent,rgba(0,0,0,.85))}
   .lt-feature .cap b{font-family:var(--head);font-size:clamp(1.3rem,3vw,2rem);display:block}
   .lt-feature .cap span{color:var(--cyan)}
-  .lt-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:340px;gap:16px;margin-top:16px}
+  .lt-grid{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:400px;gap:16px;margin-top:16px}
   .lt-grid .wide{grid-column:span 2}
   .lt-grid .full{grid-column:1/-1}
   .lt-grid button{border:0;padding:0;border-radius:20px;overflow:hidden;cursor:zoom-in;background:#111}
   .lt-grid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
   .lt-grid button:hover img{transform:scale(1.05)}
   .vm-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000}
-  @media (max-width:900px){.lt-grid{grid-template-columns:1fr 1fr;grid-auto-rows:220px;gap:12px}.lt-feature img{aspect-ratio:4/3}.latest{padding-top:56px}}
+  @media (max-width:900px){.lt-grid{grid-template-columns:1fr 1fr;grid-auto-rows:220px;gap:12px}.lt-grid .spot{grid-column:1/-1;grid-row:span 2}.lt-feature img{aspect-ratio:4/3}.latest{padding-top:56px}}
 </style>
 </head>
 <body>
@@ -239,8 +239,7 @@
     </button>
     <div class="lt-grid">
       <button class="wide" data-img="images/letana-band.jpg" data-title="สมาชิกวงหน้างาน LETANA Concert"><img src="images/letana-band.jpg" alt="สมาชิกวง Bossanovy หน้าป้ายงาน LETANA Concert" loading="lazy" style="object-position:50% 55%"></button>
-      <button data-img="images/letana-singer.jpg" data-title="ร้องสดบนเวที"><img src="images/letana-singer.jpg" alt="นักร้องร้องสดบนเวที" loading="lazy" style="object-position:50% 30%"></button>
-      <button data-img="images/letana-spotlight.jpg" data-title="ก่อนขึ้นเวที"><img src="images/letana-spotlight.jpg" alt="นักร้องยืนใต้สปอตไลต์ก่อนขึ้นเวที" loading="lazy"></button>
+      <button class="spot" data-img="images/letana-spotlight.jpg" data-title="ก่อนขึ้นเวที"><img src="images/letana-spotlight.jpg" alt="นักร้องยืนใต้สปอตไลต์ก่อนขึ้นเวที" loading="lazy" style="object-position:50% 45%"></button>
       <button class="full" data-img="images/letana-red.jpg" data-title="Bossanovy บนเวที LETANA Concert"><img src="images/letana-red.jpg" alt="Bossanovy เล่นบนเวทีไฟแดง LETANA Concert" loading="lazy" style="object-position:50% 45%"></button>
     </div>
     <div style="margin-top:22px;text-align:center"><a href="gallery.html" class="btn line">ดูแกลเลอรี่หน้างานทั้งหมด →</a></div>
